@@ -1,6 +1,6 @@
 {
   "name": "crypto-staking-app",
-  "homepage": "https://mzamry.github.io/edinar-staking-frontend-1",
+  "homepage": ".",
   "version": "1.0.0",
   "description": "E-DINAR Crypto Staking Platform",
   "main": "index.js",
@@ -14,6 +14,7 @@
     "dev": "concurrently \"npm run server\" \"npm run client\"",
     "server": "nodemon server/index.js",
     "client": "npm start"
+
   },
   "dependencies": {
     "@headlessui/react": "^1.7.15",
